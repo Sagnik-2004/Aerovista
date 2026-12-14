@@ -1,0 +1,60 @@
+{
+  "note": "Original authoring archives are unnecessary to build/run; prepared runtime assets and provenance manifests remain bundled. Optional adapters require the original inputs.",
+  "files": [
+    {
+      "name": "3d-model.fbx.zip",
+      "bytes": 1357123,
+      "sha256": "7236b00b1f1ffe0441af4285be1ad203a7805c9d39f22fe3a7aa1f00d8c5463d"
+    },
+    {
+      "name": "Explosion2.zip",
+      "bytes": 185906356,
+      "sha256": "2a26176dd207f7f06bc8dff4c0d6207c9ea6c691b12178ce05bf2a322386bcb5"
+    },
+    {
+      "name": "boeing-757-200-icelandair-cockpit.zip",
+      "bytes": 184145181,
+      "sha256": "2ad6b8367e9a80851eb5f1bfae9e0c7c5fa6c0ebc9bed656aff05a183869e2d6"
+    },
+    {
+      "name": "mig-29_-_fighter_jet_-_free.zip",
+      "bytes": 28236334,
+      "sha256": "4e4fda8f2d05c3de51b0a7b2886c8b00c62459f03cb0619a746bff8366b88cf1"
+    },
+    {
+      "name": "3d-model.obj.zip",
+      "bytes": 1035351,
+      "sha256": "3b9936d77a5708fa8ca1b87dc0f177dd9eb10d126e06a6034d591ac8bafc0eb8"
+    },
+    {
+      "name": "boeing-757.zip",
+      "bytes": 9032719,
+      "sha256": "b20380d1a7dc2eff5207a3cdf1c5ada02960422004da70b470553349ca031f3e"
+    },
+    {
+      "name": "Explosion1.zip",
+      "bytes": 142981003,
+      "sha256": "4466619ec50a6220639835a9e32c448f46d6dddeec3a88ea35a2890e1ef0d648"
+    },
+    {
+      "name": "ocean_wave.zip",
+      "bytes": 18762947,
+      "sha256": "a993c0cd703c80348c78a0158038af64fde78df15b3d7e952f85719abc8c6093"
+    },
+    {
+      "name": "water_splash.zip",
+      "bytes": 2925411,
+      "sha256": "b5c5af97844791344059fd4ffd0a9c4deb7f41357fbcde87f5f2a0e807d1e5a5"
+    },
+    {
+      "name": "cessna-182-skylane.zip",
+      "bytes": 113026565,
+      "sha256": "1fb9ca0b9e5aaaca8cea5155a6f7b8d1522de067bbb60de61f49571cac64d7db"
+    },
+    {
+      "name": "airbus_beluga.glb",
+      "bytes": 21809084,
+      "sha256": "badc9ccb3cfff6cd980f45d85ed3791f690edc0cb97e25eb3d1409545f82d58d"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "cpu": {
+    "passed": 33,
+    "failed": 0,
+    "log": "release-tests.txt"
+  },
+  "native_opengl": {
+    "render_edge_cases": "render-edges-gl.txt",
+    "model_cache_texture_depth": "model-gl.txt",
+    "transparent_effects": "effects-gl.txt",
+    "passed": true,
+    "returncodes": [
+      0,
+      0,
+      0
+    ]
+  },
+  "build": {
+    "configuration": "Release",
+    "log": "build-current.txt",
+    "warnings": 0
+  },
+  "limits": [
+    "Only Mesa llvmpipe software rendering was measured; hardware GPU targets remain unmeasured.",
+    "Thirty measured frames per timing sample are preliminary.",
+    "Original source code is MIT; third-party asset licenses remain separate."
+  ],
+  "source_sha256": {
+    "CMakeLists.txt": "29c425ef621b5fccc9fe9fce21d82618f358e3138054530ac95c30d0d7633bfc",
+    "src/core/Application.cpp": "3e17660067f2bfffb60a167a6cd52e067e58bedb65c17a7375291e1c09062276",
+    "src/core/Input.cpp": "08a294a18f5069217cabaa880d9c24f6991e8cd66851bd4c40c2ed89f43199fd",
+    "src/core/Input.hpp": "1d09068f8dcb03810a1b7d15a6fce6aa249ee51964bd6b2c2480a5be2afd7606",
+    "src/game/Checkpoints.cpp": "b1d167f4c42ef0aeb3be335b671e55b29959e17d4d8b7c8a26887b602a5b6a1d",
+    "src/render/Renderer.cpp": "acbbfb626c66a214cbb74bd4588e7d23f2d654bbe3346ab38eef5be99255a2e1",
+    "src/render/Renderer.hpp": "d8e444869c9790c4b76e958887599e651b981885df99a90d2ffbf83805824df8",
+    "src/render/ModelRenderer.cpp": "89095508f567e013458c49527e6bfbc11d820afa1c3825192ed2d49ea606fef5",
+    "src/assets/ModelAsset.cpp": "59560ae079921e9fb40834aba2b25fc9a92a7477b72410e3b03c882e87019df6",
+    "src/render/AircraftLOD.cpp": "4a4b64fbdb0d22c6d9f85dc95c442913cfb5f1f4114707177712974dcc80e9b5",
+    "src/render/TerrainLOD.cpp": "70e04868554365427d682b73efdd31ef5a1b7fb2f3df98de3301db75cfbe822d",
+    "src/render/Quality.hpp": "f125b5548880aafa6cdedbc8e28adede7e27d2ac8fdd203af876e97ede7b5832",
+    "shaders/sky_low.frag": "ce4fa4f797f886719e3ccf83be32eea447b1cd530c60c71c8f583fd64380b782",
+    "tests/release_regression_tests.cpp": "43f1a507a31b0f7dafba30ab5f033fb8b16f52d9c271e9deab5abb3cfa146c6b",
+    "tests/release_render_gl_tests.cpp": "7c92e6d9233d3e38f473dfb8001cfc25c14fe702bb0163a8dc6f5d07a747d063",
+    ".github/workflows/ci.yml": "fbea6e6f0b893b1a6a837bb90e4b2612edf5a2e4326ac55ac8bf8c5053aaff00",
+    "README.md": "bb9d72878ea9db926517d9042af1f2f0b5f53e0c9527fc01a5c0707d9dd36240",
+    "tools/benchmark.py": "30b0eeb26687e256c3aab8f8dc0c9d8295ce7f09c9641ba0d9a3d5aaa8658e97",
+    "tools/check_release.py": "eb2d6b79260eeba92d18698dedbc7cd66c8e0514a18c2ecf9300d3fa040ba64e",
+    "src/render/TerrainLOD.hpp": "5842e026eb4dbd87fb1a3ed06197fd6fe012d42b4df866e566b26315ce197985",
+    "src/render/AircraftLOD.hpp": "74af229763bd0633c4d9eee25ab31e161be294da6f4cea4f5d7ff4163955de9c",
+    "src/core/FixedStep.hpp": "4230e232d6d5f8c4d3f616f9ee27b7a094abda65ddb719937e9bb7067e679136",
+    "src/render/ForestRenderer.cpp": "21925752f15d6c1f45de58f80b6b12630f30ab54893e6f5ddd1e352d08060432",
+    "src/render/ForestRenderer.hpp": "63d099ccda9974946538a1960ce03ba56854927ec36be9f8a6743bac0298c241"
+  },
+  "asset_integrity": {
+    "passed": true,
+    "log": "assets.txt"
+  },
+  "installation": {
+    "passed": true,
+    "returncode": 0,
+    "prefix": "/tmp/aerovista-install-audit",
+    "working_directory": "/tmp/aerovista-launch-audit",
+    "resources_resolved_from_installed_layout": true,
+    "output_resolution": [
+      1920,
+      1080
+    ],
+    "scene_resolution": [
+      1152,
+      648
+    ],
+    "aircraft": "Beluga",
+    "environment": "22:00 rain",
+    "log": "installed-application.log",
+    "benchmark": false,
+    "dependency_licenses_and_gpl_source_present": true,
+    "installed_assets_shaders_config_match_source": true
+  },
+  "package_audit": {
+    "passed": true,
+    "command": "python3 tools/check_release.py --strict-tree",
+    "log": "package-audit.txt",
+    "runtime_assets_bundled": true,
+    "lfs_pointers": 0,
+    "generated_builds_in_source_tree": false,
+    "largest_file_mib": 49.9
+  },
+  "final_performance": {
+    "completed": true,
+    "report": "final/summary.json",
+    "software_target_met": false,
+    "hardware_gpu_measured": false,
+    "method": "30 measured frames per sample; fixed scene scale; compilation and correctness checks completed before measurement."
+  },
+  "binary_sha256": "d5d83e30329a1a5701984efaf163069f0935940bfbff0cb91e1d835c2bf5f55f",
+  "client_date": "2026-12-14",
+  "client_timezone": "Asia/Calcutta",
+  "cockpit_sample": "cockpit-final/summary.json"
+}

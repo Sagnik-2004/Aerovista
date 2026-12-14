@@ -1,0 +1,20 @@
+{
+  "author": "e737",
+  "title": "Cessna 172",
+  "licence": "CC-BY-4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "original_url": "https://sketchfab.com/3d-models/cessna-172-64cddaee5aff470682659a8c08525046",
+  "upstream_repository": "https://github.com/bilawalsidhu/gods-eye-view",
+  "upstream_commit": "c0a5d4141d4fa6f7648910cedd98654f2381989d",
+  "download_url": "https://raw.githubusercontent.com/bilawalsidhu/gods-eye-view/c0a5d4141d4fa6f7648910cedd98654f2381989d/public/models/c172.glb",
+  "source_sha256": "aba52b6b784534db63c1712b0189ce1b74a94edea586b41db9b795f9be3601d8",
+  "downloaded_on": "2026-11-07",
+  "uniform_scale": 0.8,
+  "rotation": "[x,y,z] -> [-z,y,x] (nose -X to -Z)",
+  "root_alignment_m": [
+    0,
+    0,
+    1.3776
+  ],
+  "nose_seating_m": 0.02691593
+}

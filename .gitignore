@@ -1,0 +1,21 @@
+# Generated builds and captures
+/build*/
+/dist/
+/captures/
+/logs/
+/benchmark-results*/
+/imgui.ini
+*.o
+*.a
+__pycache__/
+*.py[cod]
+# Local agent/cloud metadata and editor files
+/.agents/
+/.codex/
+/.aws/
+/.vscode/
+/.idea/
+.DS_Store
+# Original authoring archives are optional; runtime assets are tracked.
+/*.zip
+/airbus_beluga.glb

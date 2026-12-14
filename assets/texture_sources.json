@@ -1,0 +1,86 @@
+[
+  {
+    "asset_id": "Asphalt012",
+    "path": "assets/textures/asphalt.jpg",
+    "source_url": "https://ambientcg.com/a/Asphalt012",
+    "download_url": "https://ambientcg.com/get?file=Asphalt012_1K-JPG.zip",
+    "original_file": "Asphalt012_1K-JPG_Color.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "c7a142a1c12f517024d1b4c92472c700af86cfe3bfc12263c4260e414d4c2c59",
+    "modifications": "None; extracted original 1K JPG colour map only"
+  },
+  {
+    "asset_id": "Ground037",
+    "path": "assets/textures/grass.jpg",
+    "source_url": "https://ambientcg.com/a/Ground037",
+    "download_url": "https://ambientcg.com/get?file=Ground037_1K-JPG.zip",
+    "original_file": "Ground037_1K-JPG_Color.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "d92bec8a35b9cb16ec79b421ca0f572a7400286eae109beafa266629ef49a6cf",
+    "modifications": "None; extracted original 1K JPG colour map only"
+  },
+  {
+    "asset_id": "Rock030",
+    "path": "assets/textures/rock.jpg",
+    "source_url": "https://ambientcg.com/a/Rock030",
+    "download_url": "https://ambientcg.com/get?file=Rock030_1K-JPG.zip",
+    "original_file": "Rock030_1K-JPG_Color.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "1dca8a336518ce0adca4b5cbe2ab30819c8769388f1c15278082a99f022c615a",
+    "modifications": "None; extracted original 1K JPG colour map only"
+  },
+  {
+    "asset_id": "Ground054",
+    "path": "assets/textures/sand.jpg",
+    "source_url": "https://ambientcg.com/a/Ground054",
+    "download_url": "https://ambientcg.com/get?file=Ground054_1K-JPG.zip",
+    "original_file": "Ground054_1K-JPG_Color.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "77c0b5ac13eead1420887c608b2c28209a1ae5ba70761bf29953aa23cf3dc31b",
+    "modifications": "None; extracted original 1K JPG colour map only"
+  },
+  {
+    "asset_id": "aircraft_paint",
+    "path": "assets/textures/aircraft_paint.png",
+    "source_url": "Original AeroVista procedural paint",
+    "licence": "original project content",
+    "sha256": "88c47e32e454626ea37f29a8d49eb61dd3f4eec158f2d368efeab1c96d59025f",
+    "modifications": "Original subtle grey paint noise and panel lines; no external art"
+  },
+  {
+    "asset_id": "Grass001",
+    "path": "assets/textures/meadow_albedo.jpg",
+    "source_url": "https://ambientcg.com/a/Grass001",
+    "download_url": "https://ambientcg.com/get?file=Grass001_2K-JPG.zip",
+    "original_file": "Grass001_2K-JPG_Color.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "8a8bfcffd087134caad2a7def216f3dd2d307fbe02340ca47e3c5c71f49d50b4",
+    "source_archive_sha256": "a47570077b55f260a6c54890a560087caffb9eb8b2b78a84f8247ba1966d7d1d",
+    "physical_size_m": [
+      1.4,
+      1.4
+    ],
+    "modifications": "None; original 2K JPG lawn colour or OpenGL normal map, upstream procedural PBR material."
+  },
+  {
+    "asset_id": "Grass001",
+    "path": "assets/textures/meadow_normal.jpg",
+    "source_url": "https://ambientcg.com/a/Grass001",
+    "download_url": "https://ambientcg.com/get?file=Grass001_2K-JPG.zip",
+    "original_file": "Grass001_2K-JPG_NormalGL.jpg",
+    "licence": "CC0-1.0",
+    "licence_url": "https://docs.ambientcg.com/license/",
+    "sha256": "7ccaf9e28ea7a533e590c2e07a39e141017a5a5db8b7241730a3c287c540e881",
+    "source_archive_sha256": "a47570077b55f260a6c54890a560087caffb9eb8b2b78a84f8247ba1966d7d1d",
+    "physical_size_m": [
+      1.4,
+      1.4
+    ],
+    "modifications": "None; original 2K JPG lawn colour or OpenGL normal map, upstream procedural PBR material."
+  }
+]

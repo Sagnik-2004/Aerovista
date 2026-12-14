@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "archive": "Explosion1.zip",
+      "sha256": "4466619ec50a6220639835a9e32c448f46d6dddeec3a88ea35a2890e1ef0d648"
+    },
+    {
+      "archive": "Explosion2.zip",
+      "sha256": "2a26176dd207f7f06bc8dff4c0d6207c9ea6c691b12178ce05bf2a322386bcb5"
+    }
+  ],
+  "frames_per_sequence": 32,
+  "grid": [
+    8,
+    8
+  ],
+  "tile": 256,
+  "padding": 4,
+  "files": {
+    "explosions.png": "fc382f827e822e9c12d1abf9abe20c7cb65ff09c48ad3071a2e04a6d7c5b646b"
+  },
+  "note": "User supplied sequences; RGBA, alpha-weighted linear-light downsampling, four-pixel transparent gutters."
+}

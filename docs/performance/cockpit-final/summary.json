@@ -1,0 +1,90 @@
+{
+  "measured_at_utc": "2026-12-14T04:21:27.789380+00:00",
+  "method": "30 warm-up frames excluded; fixed simulation step per frame; VSync off; final glFinish includes completed GPU work. Stage timings are CPU submission times unless sync_stages=true. Startup and resident memory are separate.",
+  "system": {
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu": "AMD Ryzen 5 3450U with Radeon Vega Mobile Gfx",
+    "logical_cpus": 8,
+    "binary_sha256": "d5d83e30329a1a5701984efaf163069f0935940bfbff0cb91e1d835c2bf5f55f"
+  },
+  "actual_measurements": [
+    {
+      "case": "cockpit",
+      "command": [
+        "/home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/build/aerovista",
+        "--hidden",
+        "--benchmark",
+        "30",
+        "--quality",
+        "auto",
+        "--size",
+        "1280x720",
+        "--aircraft",
+        "b738",
+        "--profile",
+        "/home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/docs/performance/cockpit-final/cockpit.csv",
+        "--log",
+        "/home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/docs/performance/cockpit-final/cockpit.log",
+        "--aircraft",
+        "c182",
+        "--scenario",
+        "runway",
+        "--camera",
+        "cockpit",
+        "--time",
+        "14:00",
+        "--no-adaptive",
+        "--render-scale",
+        "0.5"
+      ],
+      "returncode": 0,
+      "wall_seconds_including_startup": 33.798,
+      "peak_sampled_rss_mib": 1115.52,
+      "renderer": "llvmpipe (LLVM 21.1.8, 256 bits)",
+      "scene": "640x360",
+      "quality": "software",
+      "scale": 0.5,
+      "measured_frames": 30,
+      "mean_ms": 169.688,
+      "p95_ms": 196.966,
+      "p99_ms": 198.131,
+      "max_ms": 245.575,
+      "fps": 5.893,
+      "triangles": 347079,
+      "draw_calls": 146,
+      "stage_means_ms": {
+        "total_ms": 169.688,
+        "events_ui_ms": 0.399,
+        "simulation_ms": 0.158,
+        "shadow_ms": 0.192,
+        "world_ui_ms": 161.906,
+        "present_ms": 7.008,
+        "gpu_ms": 164.784,
+        "terrain_ms": 14.265,
+        "water_ms": 2.608,
+        "scenery_ms": 10.159,
+        "vegetation_ms": 10.389,
+        "people_ms": 0.094,
+        "aircraft_ms": 0.33,
+        "transparency_ms": 30.7,
+        "cockpit_post_ms": 90.968
+      },
+      "sync_stages": false
+    }
+  ],
+  "targets_not_measurements": {
+    "software": {
+      "fps": 20,
+      "p95_ms": 50
+    },
+    "integrated_gpu": {
+      "fps": 30,
+      "p95_ms": 33.33
+    },
+    "dedicated_gpu": {
+      "fps": 60,
+      "p95_ms": 16.67
+    }
+  },
+  "hardware_coverage": "Only the renderer strings above were measured. Other hardware remains unmeasured."
+}

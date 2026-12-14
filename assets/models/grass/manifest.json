@@ -1,0 +1,9 @@
+{
+  "origin": "Original AeroVista project geometry",
+  "generator": "tools/prepare_grass.py",
+  "description": "Four persistent curved blades plus six near-detail blades; tapered, folded, terrain-aligned and instanced at runtime. No downloaded content or alpha cards.",
+  "files": {
+    "meadow.gltf": "ae9ec92d862babc04205692937fca667f40e88390ac669cb0ec855a50cbc8a6c",
+    "grass.bin": "fc86cca910e861dfd9be5069483980c44f247af4966613a16daa62bd4c4072c1"
+  }
+}

@@ -1,0 +1,2 @@
+PASS: resources, texture hashes, model/source hashes and bundled dependency hashes
+PASS: release audit; 436 files, 216.75 MiB; largest assets/models/b757/cockpit.glb (49.90 MiB)

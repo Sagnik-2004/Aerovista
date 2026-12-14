@@ -1,0 +1,29 @@
+{
+  "ocean": {
+    "source_vertices": 40401,
+    "source_shape_targets": 20,
+    "source_seconds": 3.966666504740715,
+    "atlas_frames": 20,
+    "frame_size": 96,
+    "gutter": 2,
+    "atlas_size": [
+      400,
+      500
+    ]
+  },
+  "splash": {
+    "source_triangles": 123012,
+    "runtime_triangles": 20624,
+    "cluster_cell": 0.035
+  },
+  "sources": {
+    "ocean_wave.zip": "a993c0cd703c80348c78a0158038af64fde78df15b3d7e952f85719abc8c6093",
+    "water_splash.zip": "b5c5af97844791344059fd4ffd0a9c4deb7f41357fbcde87f5f2a0e807d1e5a5"
+  },
+  "files": {
+    "splash.glb": "fc4d6c8e8b4c1ad537ecd3dc7d1b469b6dcb3bdc96ae85f3c7e901f171105519",
+    "ocean_animation.png": "3b30bba0c26c342d807ea8693644e2a6db0c35f6b6832edde2cfcf500bf36f75",
+    "splash-LICENSE.txt": "d472c211676b447715afdc7e5d926bd8b17b3c8dcdf2f3c0c93cb7e9a22f1a37",
+    "ocean-LICENSE.txt": "dd70caa30bb6c6cdd343335a341fc52bf45532e01352d0b67ab80d069d1cc2b7"
+  }
+}

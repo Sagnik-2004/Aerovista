@@ -1,0 +1,71 @@
+Test project /home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/build
+      Start  6: aircraft_rigs_manual_stairs_and_burning_debris
+      Start  5: extended_fleet_lighting_exhaust_bridges
+ 1/33 Test  #5: extended_fleet_lighting_exhaust_bridges ..........   Passed    1.59 sec
+      Start  8: airport_apron_clearance_lights_stairs_crowds
+ 2/33 Test  #6: aircraft_rigs_manual_stairs_and_burning_debris ...   Passed    2.12 sec
+      Start 15: transport_hangar_journey
+ 3/33 Test  #8: airport_apron_clearance_lights_stairs_crowds .....   Passed    2.29 sec
+      Start  2: water_aftermath_gear_equipment_and_cockpits
+ 4/33 Test  #2: water_aftermath_gear_equipment_and_cockpits ......   Passed    1.07 sec
+      Start  9: regional_fleet_forests_routes_crashes
+ 5/33 Test #15: transport_hangar_journey .........................   Passed    4.03 sec
+      Start 13: world_biomes_airports_walking_map
+ 6/33 Test  #9: regional_fleet_forests_routes_crashes ............   Passed    1.93 sec
+      Start  4: aircraft_control_pivots_and_crash_camera
+ 7/33 Test  #4: aircraft_control_pivots_and_crash_camera .........   Passed    1.42 sec
+      Start  7: supplied_widebody_fire_and_night_beacons
+ 8/33 Test #13: world_biomes_airports_walking_map ................   Passed    2.51 sec
+      Start  3: fighter_handling_and_sinking_water_impacts
+ 9/33 Test  #7: supplied_widebody_fire_and_night_beacons .........   Passed    0.90 sec
+      Start 19: expanded_world_stability
+10/33 Test  #3: fighter_handling_and_sinking_water_impacts .......   Passed    1.18 sec
+      Start 14: transport_airport_journey
+11/33 Test #19: expanded_world_stability .........................   Passed    2.27 sec
+      Start 16: transport_journey_low
+12/33 Test #14: transport_airport_journey ........................   Passed    1.97 sec
+      Start 18: transport_journey_coarse
+13/33 Test #18: transport_journey_coarse .........................   Passed    1.21 sec
+      Start 17: transport_journey_reduced
+14/33 Test #16: transport_journey_low ............................   Passed    1.62 sec
+      Start 11: airport_people_docking_and_crashes
+15/33 Test #11: airport_people_docking_and_crashes ...............   Passed    0.88 sec
+      Start 20: hangar_player_and_checkpoints
+16/33 Test #17: transport_journey_reduced ........................   Passed    1.44 sec
+      Start 10: adaptive_quality_rain_and_grass
+17/33 Test #20: hangar_player_and_checkpoints ....................   Passed    0.90 sec
+      Start 22: takeoff_tail_clearance
+18/33 Test #10: adaptive_quality_rain_and_grass ..................   Passed    0.53 sec
+      Start 12: human_skinning_and_boarding_stairs
+19/33 Test #12: human_skinning_and_boarding_stairs ...............   Passed    0.49 sec
+      Start 28: ground_systems
+20/33 Test #22: takeoff_tail_clearance ...........................   Passed    0.70 sec
+      Start 27: runway_loop_high
+21/33 Test #27: runway_loop_high .................................   Passed    0.30 sec
+      Start 26: runway_loop_low
+22/33 Test #28: ground_systems ...................................   Passed    0.43 sec
+      Start 25: model_assets
+23/33 Test #25: model_assets .....................................   Passed    0.15 sec
+      Start 33: airborne_physics
+24/33 Test #33: airborne_physics .................................   Passed    0.14 sec
+      Start 32: terrain_environment
+25/33 Test #32: terrain_environment ..............................   Passed    0.04 sec
+      Start 21: seeded_weather_and_detail
+26/33 Test #21: seeded_weather_and_detail ........................   Passed    0.04 sec
+      Start 31: transforms_cameras_controls
+27/33 Test #31: transforms_cameras_controls ......................   Passed    0.02 sec
+      Start 30: procedural_geometry
+28/33 Test #30: procedural_geometry ..............................   Passed    0.01 sec
+      Start 23: smoke_pool_and_fog
+29/33 Test #23: smoke_pool_and_fog ...............................   Passed    0.01 sec
+      Start 29: core_behaviour
+30/33 Test #29: core_behaviour ...................................   Passed    0.01 sec
+      Start 24: shadow_projection
+31/33 Test #24: shadow_projection ................................   Passed    0.01 sec
+      Start  1: release_input_environment_cache_and_lod
+32/33 Test #26: runway_loop_low ..................................   Passed    0.51 sec
+33/33 Test  #1: release_input_environment_cache_and_lod ..........   Passed    4.49 sec
+
+100% tests passed, 0 tests failed out of 33
+
+Total Test time (real) =  20.93 sec

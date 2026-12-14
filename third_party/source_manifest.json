@@ -1,0 +1,152 @@
+[
+  {
+    "path": "glad/LICENSE",
+    "source_url": "https://raw.githubusercontent.com/Dav1dde/glad/v2.0.8/LICENSE",
+    "sha256": "cbb325cd4ac5bd06717ffa34a322b984f9d285e4c67c8ca1b7380d6ef08c2a77",
+    "bytes": 3014
+  },
+  {
+    "path": "glad/include/KHR/khrplatform.h",
+    "source_url": "generated: glad2 2.0.8, --api gl:core=3.3 --extensions empty --reproducible c",
+    "sha256": "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83",
+    "bytes": 11131
+  },
+  {
+    "path": "glad/include/glad/gl.h",
+    "source_url": "generated: glad2 2.0.8, --api gl:core=3.3 --extensions empty --reproducible c",
+    "sha256": "1dd88d36c984ca81cbc4a2c4098aea4b14a16af10ed109e72b6b39e8eca4a3c4",
+    "bytes": 110615
+  },
+  {
+    "path": "glad/src/gl.c",
+    "source_url": "generated: glad2 2.0.8, --api gl:core=3.3 --extensions empty --reproducible c",
+    "sha256": "421def813ec71345297c1a707a738cb2b01358ef8bf849f64ba45fad66277466",
+    "bytes": 58477
+  },
+  {
+    "path": "imgui/LICENSE.txt",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/LICENSE.txt",
+    "sha256": "c80c5789748d955c4a650562baa0d750494e2c7128c2ca66aaebe2e3c4e198bf",
+    "bytes": 1083
+  },
+  {
+    "path": "imgui/backends/imgui_impl_glfw.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/backends/imgui_impl_glfw.cpp",
+    "sha256": "e1c653cb36bd9e4ac5895b11ba4ca019de575a360c9a87fad07f170b4b0ffe4c",
+    "bytes": 52378
+  },
+  {
+    "path": "imgui/backends/imgui_impl_glfw.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/backends/imgui_impl_glfw.h",
+    "sha256": "bf83666dc070981c9c656c904cb3eac8dd4fb4fa826d34945620301563319cf6",
+    "bytes": 4851
+  },
+  {
+    "path": "imgui/backends/imgui_impl_opengl3.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/backends/imgui_impl_opengl3.cpp",
+    "sha256": "cf3c535e3a673e19ef893da4b7d370197547cc1350acd5051e842606aef951d7",
+    "bytes": 50057
+  },
+  {
+    "path": "imgui/backends/imgui_impl_opengl3.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/backends/imgui_impl_opengl3.h",
+    "sha256": "8239b72a4325f370c275d34b655b3fcaf2660ce9d7acfdea494a303dd51f9e5c",
+    "bytes": 3574
+  },
+  {
+    "path": "imgui/backends/imgui_impl_opengl3_loader.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/backends/imgui_impl_opengl3_loader.h",
+    "sha256": "9d17b1679dc876e0ca693631030e70656c372c808c6767644c3b545834483e24",
+    "bytes": 39149
+  },
+  {
+    "path": "imgui/imconfig.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imconfig.h",
+    "sha256": "0884061cc43e27e1d346fe18dcd1425792eb2532d3d16610a82eb5ac751f7594",
+    "bytes": 11579
+  },
+  {
+    "path": "imgui/imgui.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui.cpp",
+    "sha256": "af1cc31255fbf58d57ecc9d727cbd39a84e44fa8f11be7fd419fa0100c5255d8",
+    "bytes": 882057
+  },
+  {
+    "path": "imgui/imgui.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui.h",
+    "sha256": "2d0180859ff85e7fe66ed9999b0f05f2fc45176773046a8f86b3b6bd190b0765",
+    "bytes": 378236
+  },
+  {
+    "path": "imgui/imgui_draw.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui_draw.cpp",
+    "sha256": "9d2d9ee6745d9b98d7f39a16da8ffcf783f90bb8c9e931038fc8e9a15cbe3d84",
+    "bytes": 258761
+  },
+  {
+    "path": "imgui/imgui_internal.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui_internal.h",
+    "sha256": "1363c617a743957f367afe1c6c88345870b7aa25ee339809fb915466e4fb9575",
+    "bytes": 272833
+  },
+  {
+    "path": "imgui/imgui_tables.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui_tables.cpp",
+    "sha256": "4ea380fa9d49cac6cbfbc8b969969f9b0705518ec9ca340681d8c70e3eefbc28",
+    "bytes": 247597
+  },
+  {
+    "path": "imgui/imgui_widgets.cpp",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imgui_widgets.cpp",
+    "sha256": "54ac29dbcbe70091f5e5fc2cb4099e6d0b9d1c939e5158f2be983cb508714414",
+    "bytes": 517769
+  },
+  {
+    "path": "imgui/imstb_rectpack.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imstb_rectpack.h",
+    "sha256": "2efa3d5f7d003c19743b15155dad9f46d9f9fc783a18893d703b431d3c990972",
+    "bytes": 20344
+  },
+  {
+    "path": "imgui/imstb_textedit.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imstb_textedit.h",
+    "sha256": "77010e494caf72c178b573569612aec409d24380409676325a31d02de0ec64b7",
+    "bytes": 57128
+  },
+  {
+    "path": "imgui/imstb_truetype.h",
+    "source_url": "https://raw.githubusercontent.com/ocornut/imgui/v1.91.9b/imstb_truetype.h",
+    "sha256": "87f08919ae8e7223451d0e9d06b62829075d3e920c9e6ad436db9d7e7427ffce",
+    "bytes": 199485
+  },
+  {
+    "path": "stb/LICENSE",
+    "source_url": "https://raw.githubusercontent.com/nothings/stb/d14d46f6b44456eb88beac58cba833a4135d4c89/LICENSE",
+    "sha256": "bebfe904b14301657e4e5d655c811d51fd31b97c455b9cc2d8600d6bac6cff63",
+    "bytes": 2510
+  },
+  {
+    "path": "stb/stb_image.h",
+    "source_url": "https://raw.githubusercontent.com/nothings/stb/d14d46f6b44456eb88beac58cba833a4135d4c89/stb_image.h",
+    "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3",
+    "bytes": 283010
+  },
+  {
+    "path": "stb/stb_image_write.h",
+    "source_url": "https://raw.githubusercontent.com/nothings/stb/d14d46f6b44456eb88beac58cba833a4135d4c89/stb_image_write.h",
+    "sha256": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05",
+    "bytes": 71221
+  },
+  {
+    "path": "cgltf/cgltf.h",
+    "source_url": "https://raw.githubusercontent.com/jkuhlmann/cgltf/85cd62382dfea638278962690cf515023f33ed00/cgltf.h",
+    "sha256": "efb169dee911696b5d35fc8e3f7ea0c56d679debc529eba9ca6aa6443ba9d5e9",
+    "bytes": 205754
+  },
+  {
+    "path": "cgltf/LICENSE",
+    "source_url": "https://raw.githubusercontent.com/jkuhlmann/cgltf/85cd62382dfea638278962690cf515023f33ed00/LICENSE",
+    "sha256": "f619925f80ef862497aaf8e8155ef218fa6a2190055129523ca3df9119a9ba95",
+    "bytes": 1066
+  }
+]

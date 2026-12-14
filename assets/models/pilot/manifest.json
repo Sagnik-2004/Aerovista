@@ -1,0 +1,17 @@
+{
+  "source": "https://opengameart.org/content/bald-man-rigged",
+  "download": "https://opengameart.org/sites/default/files/baldman_painted_rigged.zip",
+  "author": "EmoPreben",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_zip_sha256": "7441f2d10387ad1e178a49c7607bb35140abd836cf284d5f0290f489b1b3e52a",
+  "changes": "FBX converted using Assimp 6.0 glTF2 exporter; albedo and normal texture bindings restored; nonmetallic rough material. Geometry and skeleton retained. Runtime scales height to 1.8 m and animates the rig. Uniform adaptation: white shirt, navy trousers, leather shoes, skinned cap, collar, tie, four-stripe epaulettes, wing badge and belt. Accessory-free civilian body retained.",
+  "files": {
+    "pilot.gltf": "9eb36487e72791edb3d16adc89999b72734fa882bea4b17933e840d00333d472",
+    "pilot.bin": "2f31f025a934642714ba011a0eac6394e272d460a8616f53556cfaf66b8c7f1c",
+    "civilian.gltf": "85197b3f64f86906a4160fe73f472521eb56049ceba6d1ed8a86b53ace45d995",
+    "civilian.bin": "96cc02283162a115a68129ccd0641bcc79c1d1180ac867ce6babdfed293c9b05",
+    "albedo.png": "50b2bf528e79daf30084bd8305eb8cfb924748a7f84a06940795f1d136659f4f",
+    "normal.png": "33c71b4ad09ebf342ffc60613e3f795e03d76a19e5e9c1e66e740da374d30b0f"
+  }
+}

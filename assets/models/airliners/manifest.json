@@ -1,0 +1,38 @@
+[
+  {
+    "path": "assets/models/airliners/B737_nologo.glb",
+    "source": "https://github.com/amvlab/aircraft-models/blob/91d835e8e851b2317fe79af291c9fed6153fd525/models/B737_nologo.glb",
+    "author": "amvlab",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_commit": "91d835e8e851b2317fe79af291c9fed6153fd525",
+    "bytes": 174108,
+    "sha256": "fa1f96261ac9e29d0c7c9ce239fde72f1109029527e1540794e237d581435d2d",
+    "triangles": 2670,
+    "nodes": 1,
+    "images": 1,
+    "animations": 0,
+    "required_extensions": [],
+    "changes": "None. Original filename and bytes retained.",
+    "validation": "Bundled cgltf parse, load_buffers and validate passed. Not tested in the AeroVista renderer.",
+    "integration_status": "Parked scenery in the expanded region; real scale normalised by source wing span."
+  },
+  {
+    "path": "assets/models/airliners/A320_nologo.glb",
+    "source": "https://github.com/amvlab/aircraft-models/blob/91d835e8e851b2317fe79af291c9fed6153fd525/models/A320_nologo.glb",
+    "author": "amvlab",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_commit": "91d835e8e851b2317fe79af291c9fed6153fd525",
+    "bytes": 250472,
+    "sha256": "08cc60caafe3d0937f3e12e72c28bcb96dfdb39763ac124bcd4da8adaea11ab9",
+    "triangles": 5229,
+    "nodes": 1,
+    "images": 1,
+    "animations": 0,
+    "required_extensions": [],
+    "changes": "None. Original filename and bytes retained.",
+    "validation": "Bundled cgltf parse, load_buffers and validate passed. Not tested in the AeroVista renderer.",
+    "integration_status": "Parked scenery in the expanded region; real scale normalised by source wing span."
+  }
+]

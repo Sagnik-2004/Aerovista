@@ -1,0 +1,32 @@
+name: Build and regressions
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential cmake ninja-build libgl1-mesa-dev libgl1-mesa-dri libglfw3-dev libglm-dev python3 xvfb xauth
+      - name: Check packaged assets and documentation
+        run: python3 tools/check_release.py
+      - name: Configure and build Release
+        run: |
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+          cmake --build build --parallel 2
+      - name: Physics, checkpoints, environment and CPU regressions
+        run: ctest --test-dir build --output-on-failure --parallel 2
+      - name: Native OpenGL texture and transparency regressions
+        run: |
+          xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 ./build/aerovista_model_gl_tests . tests/models
+          xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 ./build/aerovista_effects_gl_tests . tests/models
+      - name: Resize, dusk and rain render edges
+        run: xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 ./build/aerovista_release_render_gl_tests .
+      - name: Night and rain runtime smoke check
+        run: xvfb-run -a env LIBGL_ALWAYS_SOFTWARE=1 ./build/aerovista --hidden --frames 3 --quality auto --size 960x540 --time 22:00 --weather rain --scenario runway

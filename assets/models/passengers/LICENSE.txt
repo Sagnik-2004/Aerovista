@@ -1,0 +1,5 @@
+npc girl Stef by supersteve
+https://opengameart.org/content/npc-girl-stef
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+See manifest.json for archive provenance and conversion.

@@ -1,0 +1,157 @@
+libEGL warning: failed to get driver name for fd -1
+
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+libEGL warning: failed to get driver name for fd -1
+
+MESA: error: ZINK: failed to choose pdev
+libEGL warning: egl: failed to create dri2 screen
+[04:16:20] [INFO] Texture loaded: explosions.png 1024x1024 sRGB
+[04:16:20] [INFO] Texture loaded: ocean_animation.png 400x500 linear
+[04:16:20] [INFO] 3D grass assets loaded: persistent curved blades and near-detail mesh; instanced, terrain-aligned and bounded
+[04:16:20] [INFO] Biome forests: 293631 trees; six species, two geometry LODs, bounded instancing
+[04:16:20] [INFO] Model texture decoded: 737-panel.png 1024x1024 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: OH-PANEL.png 1024x1024 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: lights.png 1024x1024 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: du-panel.png 256x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: cent-panel.png 1024x1024 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: digits2.png 256x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: autopilot-pnl.png 1024x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: digits2.png 256x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: EFIS.png 1024x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: autopilot-pnl-lettering.png 1024x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: efis-frame.png 512x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: screen-test.png 256x256 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: ati.png 512x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: altasi.png 512x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Model texture decoded: vor.png 512x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Imported cockpit.glb (34576 triangles, 39 nodes)
+[04:16:21] [INFO] Model texture decoded: 737-800.png 512x512 sRGB, glTF UV orientation
+[04:16:21] [INFO] Imported exterior.glb (35045 triangles, 41 nodes)
+[04:16:22] [INFO] Model texture decoded: Image_0 512x512 sRGB, glTF UV orientation
+[04:16:22] [INFO] Model texture decoded: Image_1 16x64 sRGB, glTF UV orientation
+[04:16:22] [INFO] Imported aircraft.glb (275562 triangles, 33 nodes)
+[04:16:22] [INFO] Model texture decoded: Image_0 512x512 sRGB, glTF UV orientation
+[04:16:22] [INFO] Model texture decoded: Image_1 16x64 sRGB, glTF UV orientation
+[04:16:22] [INFO] Imported parked.glb (63351 triangles, 2 nodes)
+[04:16:22] [INFO] Imported aircraft.glb (82384 triangles, 63 nodes)
+[04:16:23] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[04:16:23] [INFO] Model texture decoded: image1 512x512 sRGB, glTF UV orientation
+[04:16:23] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image3 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image5 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image8 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image9 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image10 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image11 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image13 512x512 sRGB, glTF UV orientation
+[04:16:24] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[04:16:25] [INFO] Model texture decoded: image15 512x512 sRGB, glTF UV orientation
+[04:16:25] [INFO] Model texture decoded: image16 512x512 sRGB, glTF UV orientation
+[04:16:25] [INFO] Model texture decoded: image17 512x512 sRGB, glTF UV orientation
+[04:16:25] [INFO] Model texture decoded: image18 512x512 linear, glTF UV orientation
+[04:16:25] [INFO] Model texture decoded: image20 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image21 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Imported aircraft.glb (242815 triangles, 18 nodes)
+[04:16:26] [WARN] Material default: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[04:16:26] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[04:16:26] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image1 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image3 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image5 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image8 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image9 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image10 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image11 512x512 sRGB, glTF UV orientation
+[04:16:26] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image13 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image15 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image16 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image17 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image18 512x512 linear, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image20 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Model texture decoded: image21 512x512 sRGB, glTF UV orientation
+[04:16:27] [INFO] Imported parked.glb (46982 triangles, 2 nodes)
+[04:16:27] [WARN] Material default: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[04:16:27] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[04:16:27] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[04:16:28] [INFO] Model texture decoded: image2 512x512 linear, glTF UV orientation
+[04:16:28] [INFO] Model texture decoded: image1 512x512 linear, glTF UV orientation
+[04:16:28] [INFO] Imported aircraft.glb (33554 triangles, 19 nodes)
+[04:16:29] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[04:16:29] [INFO] Model texture decoded: image1 512x512 sRGB, glTF UV orientation
+[04:16:29] [INFO] Model texture decoded: image2 256x256 sRGB, glTF UV orientation
+[04:16:29] [INFO] Model texture decoded: image3 512x512 sRGB, glTF UV orientation
+[04:16:29] [INFO] Imported aircraft.glb (34712 triangles, 25 nodes)
+[04:16:29] [INFO] Static aircraft LOD 0: 2061 triangles, one batch
+[04:16:29] [INFO] Static aircraft LOD 1: 4673 triangles, one batch
+[04:16:29] [INFO] Static aircraft LOD 2: 5658 triangles, one batch
+[04:16:31] [INFO] Static aircraft LOD 3: 4342 triangles, one batch
+[04:16:31] [INFO] Static aircraft LOD 4: 3416 triangles, one batch
+[04:16:32] [INFO] Static aircraft LOD 5: 6713 triangles, one batch
+[04:16:32] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: image1 1024x1024 linear, glTF UV orientation
+[04:16:33] [INFO] Imported pilot.gltf (9125 triangles, 208 nodes)
+[04:16:33] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: image1 512x512 linear, glTF UV orientation
+[04:16:33] [INFO] Imported civilian.gltf (8784 triangles, 208 nodes)
+[04:16:33] [INFO] Model texture decoded: mouth SUPER! 256x256 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: 2014-12-31 22.17.24 128x205 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: myeye 128x87 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: girl jeans 512x512 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: girlshirt1 512x512 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: headHDfem2 512x512 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: shoes2 256x256 sRGB, glTF UV orientation
+[04:16:33] [INFO] Model texture decoded: ladyarms 512x512 sRGB, glTF UV orientation
+[04:16:33] [INFO] Imported female.gltf (5529 triangles, 56 nodes)
+[04:16:34] [INFO] Texture loaded: facade.png 512x512 sRGB
+[04:16:35] [INFO] Texture loaded: aircraft_paint.png 256x128 sRGB
+[04:16:36] [INFO] Texture loaded: meadow_albedo.jpg 512x512 sRGB
+[04:16:37] [INFO] Texture loaded: meadow_normal.jpg 512x512 linear
+[04:16:37] [INFO] Texture loaded: sand.jpg 512x512 sRGB
+[04:16:37] [INFO] Texture loaded: rock.jpg 512x512 sRGB
+[04:16:37] [INFO] Texture loaded: asphalt.jpg 512x512 sRGB
+[04:16:37] [INFO] GLSL 330 shaders compiled; terrain/sky/water and procedural mesh buffers uploaded
+[04:16:37] [INFO] Graphics: quality=software, texture cap=512, terrain triangles=663552, culling chunks=157, spatial airport batches=182
+[04:16:37] [INFO] Terrain colour/normal maps use mipmaps and anisotropic filtering; grass material repeats at its authored 1.4 m size
+[04:16:37] [INFO] Scene framebuffer: 480x270, MSAA=0, FXAA=on
+[04:16:38] [INFO] Scene framebuffer: 480x270, MSAA=2, FXAA=on
+[04:16:43] [INFO] Scene framebuffer: 480x270, MSAA=0, FXAA=on
+[04:16:43] [INFO] Scene framebuffer: 481x271, MSAA=0, FXAA=on
+[04:16:43] [INFO] Scene framebuffer: 481x271, MSAA=2, FXAA=on
+[04:16:44] [INFO] Scene framebuffer: 481x271, MSAA=0, FXAA=on
+[04:16:44] [INFO] Scene framebuffer: 600x450, MSAA=0, FXAA=on
+[04:16:44] [INFO] Scene framebuffer: 600x450, MSAA=2, FXAA=on
+[04:16:44] [INFO] Scene framebuffer: 600x450, MSAA=0, FXAA=on
+[04:16:44] [INFO] Scene framebuffer: 1x1, MSAA=0, FXAA=on
+[04:16:45] [INFO] Scene framebuffer: 1x1, MSAA=2, FXAA=on
+[04:16:45] [INFO] Scene framebuffer: 1x1, MSAA=0, FXAA=on
+[04:16:45] [INFO] Scene framebuffer: 320x180, MSAA=0, FXAA=on
+PASS: software sky, odd/minimum target sizes, MSAA on/off resize, day/dusk/night and rain; valid native OpenGL state

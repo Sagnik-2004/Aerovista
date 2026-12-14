@@ -1,0 +1,8 @@
+Bald Man - Rigged
+Author: EmoPreben
+Source: https://opengameart.org/content/bald-man-rigged
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The author dedicates this model and its textures to the public domain under CC0.
+See manifest.json for the original archive hash and conversion details.

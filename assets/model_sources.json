@@ -1,0 +1,74 @@
+[
+  {
+    "path": "assets/models/c172/aircraft.glb",
+    "sha256": "b868bed103bcdc56c0834ab2a30192a6473ced9e6e0a1be84eb3b1d786d855d1",
+    "bytes": 1864424,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/aircraft.gltf",
+    "sha256": "afb2d9737c87c02b4608f10c6bb0c951d109790c2cccf57c99725eeabf5c40c4",
+    "bytes": 30680,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/aircraft.bin",
+    "sha256": "7f32753e8c743f8782b29d3bbd65b29413f5bc3a8a58486fc9029c0a8763a214",
+    "bytes": 1846677,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/source/original.glb",
+    "sha256": "aba52b6b784534db63c1712b0189ce1b74a94edea586b41db9b795f9be3601d8",
+    "bytes": 526088,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/ATTRIBUTION.md",
+    "sha256": "fa50f600375c793c32692584595af53d274f17e63f5956d6aafe9e5b06cfb8fd",
+    "bytes": 1935,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/LICENSE.md",
+    "sha256": "4e4169ac86cec51005df641472acfde1eb342706155f905832b7bb0d3874b758",
+    "bytes": 367,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/c172/source/provenance.json",
+    "sha256": "e93cbaffb34124f2a232b275d7068d58902d76c398ce07a2a7f214589c8d3a0f",
+    "bytes": 804,
+    "licence": "CC-BY-4.0"
+  },
+  {
+    "path": "assets/models/b738/exterior.glb",
+    "source": "https://github.com/soitanen/737-800/tree/5faef486500aba227804b59b014faf9619e3a18d",
+    "licence": "GPL-2.0",
+    "sha256": "d4bdcd3918655376ca39c86d658579c2c1abd4c470fa9758a4f762aefd3cba1b"
+  },
+  {
+    "path": "assets/models/b738/cockpit.glb",
+    "source": "https://github.com/soitanen/737-800/tree/5faef486500aba227804b59b014faf9619e3a18d",
+    "licence": "GPL-2.0",
+    "sha256": "116aedd0241461c171a0f5677dffbb395032f1eddfcab6bdf5e3065be6b0bab0"
+  },
+  {
+    "path": "assets/models/b738/source.tar.gz",
+    "source": "https://github.com/soitanen/737-800/tree/5faef486500aba227804b59b014faf9619e3a18d",
+    "licence": "GPL-2.0",
+    "sha256": "b3b6fe6d471a4c0052070bb1d0c112901968d400f2e5998c4088ff2e40bd6db6"
+  },
+  {
+    "path": "assets/models/airliners/B737_nologo.glb",
+    "source": "https://github.com/amvlab/aircraft-models/tree/91d835e8e851b2317fe79af291c9fed6153fd525",
+    "licence": "CC-BY-4.0",
+    "sha256": "fa1f96261ac9e29d0c7c9ce239fde72f1109029527e1540794e237d581435d2d"
+  },
+  {
+    "path": "assets/models/airliners/A320_nologo.glb",
+    "source": "https://github.com/amvlab/aircraft-models/tree/91d835e8e851b2317fe79af291c9fed6153fd525",
+    "licence": "CC-BY-4.0",
+    "sha256": "08cc60caafe3d0937f3e12e72c28bcb96dfdb39763ac124bcd4da8adaea11ab9"
+  }
+]

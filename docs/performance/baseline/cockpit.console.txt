@@ -1,0 +1,231 @@
+[19:22:23] [INFO] AeroVista 0.10.2 / World expansion starting
+[19:22:23] [INFO] Resources: /home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/build/resources
+libEGL warning: failed to get driver name for fd -1
+
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+libEGL warning: failed to get driver name for fd -1
+
+MESA: error: ZINK: failed to choose pdev
+libEGL warning: egl: failed to create dri2 screen
+[19:22:23] [INFO] GPU vendor: Mesa
+Renderer: llvmpipe (LLVM 21.1.8, 256 bits)
+OpenGL: 4.5 (Core Profile) Mesa 26.0.8-1ubuntu0.3
+GLSL: 4.50
+GLFW: 3.4.0 Wayland X11 GLX Null EGL OSMesa monotonic shared
+[19:22:23] [WARN] Software renderer detected. This can verify rendering, but is not a laptop performance benchmark.
+[19:22:24] [INFO] Automatic software-rendering profile: reduced scene resolution, Low shaders and shadows off. Explicit --quality high remains available.
+[19:22:24] [INFO] Aircraft spawn: scenario=runway, TAS=0.000000 m/s, altitude=9.303900 m MSL
+[19:22:24] [INFO] Texture loaded: explosions.png 1024x1024 sRGB
+[19:22:24] [INFO] Texture loaded: ocean_animation.png 400x500 linear
+[19:22:24] [INFO] 3D grass assets loaded: persistent curved blades and near-detail mesh; instanced, terrain-aligned and bounded
+[19:22:25] [INFO] Biome forests: 293631 trees; six species, two geometry LODs, bounded instancing
+[19:22:25] [INFO] Model texture decoded: 737-panel.png 1024x1024 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: OH-PANEL.png 1024x1024 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: lights.png 1024x1024 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: du-panel.png 256x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: cent-panel.png 1024x1024 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: digits2.png 256x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: autopilot-pnl.png 1024x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: digits2.png 256x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: EFIS.png 1024x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: autopilot-pnl-lettering.png 1024x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: efis-frame.png 512x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: screen-test.png 256x256 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: ati.png 512x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: altasi.png 512x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: vor.png 512x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Imported cockpit.glb (34576 triangles, 39 nodes)
+[19:22:25] [INFO] Model texture decoded: 737-800.png 1024x1024 sRGB, glTF UV orientation
+[19:22:25] [INFO] Imported exterior.glb (35045 triangles, 41 nodes)
+[19:22:25] [INFO] Model texture decoded: Image_0 512x512 sRGB, glTF UV orientation
+[19:22:25] [INFO] Model texture decoded: Image_1 16x64 sRGB, glTF UV orientation
+[19:22:25] [INFO] Imported aircraft.glb (275562 triangles, 33 nodes)
+[19:22:26] [INFO] Model texture decoded: Image_0 512x512 sRGB, glTF UV orientation
+[19:22:26] [INFO] Model texture decoded: Image_1 16x64 sRGB, glTF UV orientation
+[19:22:26] [INFO] Imported parked.glb (63351 triangles, 2 nodes)
+[19:22:26] [INFO] Imported aircraft.glb (82384 triangles, 63 nodes)
+[19:22:27] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image1 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image3 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image5 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image8 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image9 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image10 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image11 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image13 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[19:22:27] [INFO] Model texture decoded: image15 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image16 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image17 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image18 512x512 linear, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image20 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image21 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Imported aircraft.glb (242815 triangles, 18 nodes)
+[19:22:28] [WARN] Material default: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[19:22:28] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[19:22:28] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image1 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image3 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image5 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image8 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image9 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image10 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image11 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image13 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image15 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image16 512x512 sRGB, glTF UV orientation
+[19:22:28] [INFO] Model texture decoded: image17 512x512 sRGB, glTF UV orientation
+[19:22:29] [INFO] Model texture decoded: image18 512x512 linear, glTF UV orientation
+[19:22:29] [INFO] Model texture decoded: image20 512x512 sRGB, glTF UV orientation
+[19:22:29] [INFO] Model texture decoded: image21 512x512 sRGB, glTF UV orientation
+[19:22:29] [INFO] Imported parked.glb (46982 triangles, 2 nodes)
+[19:22:29] [WARN] Material default: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[19:22:29] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[19:22:29] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[19:22:29] [INFO] Model texture decoded: image2 1024x1024 linear, glTF UV orientation
+[19:22:29] [INFO] Model texture decoded: image1 1024x1024 linear, glTF UV orientation
+[19:22:29] [INFO] Imported aircraft.glb (33554 triangles, 19 nodes)
+[19:22:29] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[19:22:30] [INFO] Model texture decoded: image1 1024x1024 sRGB, glTF UV orientation
+[19:22:30] [INFO] Model texture decoded: image2 256x256 sRGB, glTF UV orientation
+[19:22:30] [INFO] Model texture decoded: image3 1024x1024 sRGB, glTF UV orientation
+[19:22:30] [INFO] Imported aircraft.glb (34712 triangles, 25 nodes)
+[19:22:30] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[19:22:30] [INFO] Model texture decoded: image1 1024x1024 linear, glTF UV orientation
+[19:22:30] [INFO] Imported pilot.gltf (9125 triangles, 208 nodes)
+[19:22:30] [INFO] Model texture decoded: image0 512x512 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: image1 512x512 linear, glTF UV orientation
+[19:22:31] [INFO] Imported civilian.gltf (8784 triangles, 208 nodes)
+[19:22:31] [INFO] Model texture decoded: mouth SUPER! 256x256 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: 2014-12-31 22.17.24 128x205 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: myeye 128x87 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: girl jeans 512x512 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: girlshirt1 512x512 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: headHDfem2 512x512 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: shoes2 256x256 sRGB, glTF UV orientation
+[19:22:31] [INFO] Model texture decoded: ladyarms 512x512 sRGB, glTF UV orientation
+[19:22:31] [INFO] Imported female.gltf (5529 triangles, 56 nodes)
+[19:22:31] [INFO] Texture loaded: facade.png 512x512 sRGB
+[19:22:32] [INFO] Texture loaded: aircraft_paint.png 256x128 sRGB
+[19:22:32] [INFO] Texture loaded: meadow_albedo.jpg 1024x1024 sRGB
+[19:22:33] [INFO] Texture loaded: meadow_normal.jpg 1024x1024 linear
+[19:22:33] [INFO] Texture loaded: sand.jpg 1024x1024 sRGB
+[19:22:33] [INFO] Texture loaded: rock.jpg 1024x1024 sRGB
+[19:22:33] [INFO] Texture loaded: asphalt.jpg 1024x1024 sRGB
+[19:22:33] [INFO] GLSL 330 shaders compiled; terrain/sky/water and procedural mesh buffers uploaded
+[19:22:33] [INFO] Graphics: quality=software, texture cap=1024, terrain triangles=663552, culling chunks=157, airport batches=5
+[19:22:33] [INFO] Terrain colour/normal maps use mipmaps and anisotropic filtering; grass material repeats at its authored 1.4 m size
+[19:22:33] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image1 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image3 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image5 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image8 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image9 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image10 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image11 1024x1024 sRGB, glTF UV orientation
+[19:22:34] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image13 1024x1024 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image15 1024x1024 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image16 1024x1024 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image17 1024x1024 sRGB, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image18 1024x1024 linear, glTF UV orientation
+[19:22:35] [INFO] Model texture decoded: image20 1024x1024 sRGB, glTF UV orientation
+[19:22:36] [INFO] Model texture decoded: image21 1024x1024 sRGB, glTF UV orientation
+[19:22:37] [INFO] Imported aircraft.glb (242815 triangles, 18 nodes)
+[19:22:37] [WARN] Material default: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[19:22:37] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[19:22:38] [INFO] Model texture decoded: image0 1024x1024 sRGB, glTF UV orientation
+[19:22:38] [INFO] Model texture decoded: image1 1024x1024 sRGB, glTF UV orientation
+[19:22:38] [INFO] Model texture decoded: image2 64x64 sRGB, glTF UV orientation
+[19:22:38] [INFO] Model texture decoded: image3 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image5 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image6 512x512 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image7 512x512 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image8 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image9 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image10 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image11 1024x1024 sRGB, glTF UV orientation
+[19:22:39] [INFO] Model texture decoded: image12 1x1 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image13 1024x1024 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image14 512x512 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image15 1024x1024 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image16 1024x1024 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image17 1024x1024 sRGB, glTF UV orientation
+[19:22:40] [INFO] Model texture decoded: image18 1024x1024 linear, glTF UV orientation
+[19:22:41] [INFO] Model texture decoded: image20 1024x1024 sRGB, glTF UV orientation
+[19:22:41] [INFO] Model texture decoded: image21 1024x1024 sRGB, glTF UV orientation
+[19:22:41] [INFO] Imported aircraft.glb (242815 triangles, 18 nodes)
+[19:22:41] [WARN] Material default: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material int1: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material erj_windshield: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material lights.001: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material AeroVista.ND: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material AeroVista.PFD: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material erj_belly: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material gauge_c182t_1: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material lights.002: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material lights: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material int2: optional specular/IOR extensions are not shaded
+[19:22:41] [WARN] Material c182_sign_1: optional specular/IOR extensions are not shaded
+[19:22:43] [INFO] Scene scale=0.500000; UI uses native framebuffer resolution
+[19:22:43] [INFO] Preparing render pipelines...
+[19:22:43] [INFO] Scene framebuffer: 32x32, MSAA=0, FXAA=on
+[19:22:48] [INFO] Scene framebuffer: 640x360, MSAA=0, FXAA=on
+[19:22:49] [INFO] Character, exterior, effects and cockpit render pipelines primed before interaction
+[19:22:49] [INFO] World expansion: taxi / flight / landing; initial camera=cockpit
+[19:22:49] [INFO] Environment: 14:00, world view=airport
+[19:22:49] [INFO] Loaded /home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/build/resources/config/controls.ini
+[19:22:49] [INFO] Resources prepared; starting render loop
+[19:22:49] [INFO] BENCHMARK: 30 warm-up frames excluded; measured wall time includes GPU completion; VSync disabled
+[19:23:00] [INFO] Frame profile saved: /home/sagnik/AeroVista/AeroVista_World_Stability_0.10.2/docs/performance/baseline/cockpit.csv
+[19:23:00] [INFO] Frame pacing: p95_ms=271.914577, p99_ms=289.526101, max_ms=338.007548, frames_over_50ms=30
+[19:23:00] [INFO] Player on_foot=no, gates=0/5
+[19:23:00] [INFO] Weather seed=47, weather_seconds=1.000000, rain_visible=0, terrain_cells=576
+[19:23:00] [INFO] Smoke pool: alive=21, capacity=384, dropped=0
+[19:23:00] [INFO] Flight summary: seconds=1.000000, TAS=0.020431, altitude_MSL=9.298432, mode=runway
+[19:23:00] [INFO] BENCHMARK_RESULT quality=software scale=0.50 scene=640x360 frames=30 mean_ms=202.46 p95_ms=271.91 fps=4.94 triangles=723140 draw_calls=332 visible_chunks=54/157
+[19:23:00] [INFO] Clean shutdown: frames=60, simulation ticks=120, camera=Cockpit, draw calls=332

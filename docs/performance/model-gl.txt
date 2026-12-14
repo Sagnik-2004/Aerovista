@@ -1,0 +1,25 @@
+libEGL warning: failed to get driver name for fd -1
+
+libEGL warning: MESA-LOADER: failed to retrieve device information
+
+libEGL warning: failed to get driver name for fd -1
+
+MESA: error: ZINK: failed to choose pdev
+libEGL warning: egl: failed to create dri2 screen
+[04:16:47] [INFO] Model texture decoded: image0 2x2 sRGB, glTF UV orientation
+[04:16:47] [INFO] Imported quad.gltf (2 triangles, 1 nodes)
+[04:16:48] [INFO] Model texture decoded: image0 2x2 sRGB, glTF UV orientation
+[04:16:48] [INFO] Imported quad.glb (2 triangles, 1 nodes)
+[04:16:48] [INFO] Model texture decoded: image0 2x2 sRGB, glTF UV orientation
+[04:16:48] [INFO] Model texture decoded: image1 2x2 linear, glTF UV orientation
+[04:16:48] [INFO] Model texture decoded: image2 2x2 linear, glTF UV orientation
+[04:16:48] [INFO] Model texture decoded: image3 2x2 linear, glTF UV orientation
+[04:16:48] [INFO] Model texture decoded: image4 2x2 sRGB, glTF UV orientation
+[04:16:48] [INFO] Imported pbr.gltf (2 triangles, 1 nodes)
+[04:16:51] [INFO] Model texture decoded: image0 2x2 sRGB, glTF UV orientation
+[04:16:51] [INFO] Imported mask.gltf (2 triangles, 1 nodes)
+[04:16:51] [INFO] Imported blend.gltf (4 triangles, 2 nodes)
+[04:16:51] [WARN] Procedural fallback: Unsupported/oversized model image: image0
+[04:16:51] [WARN] Procedural fallback: filesystem error: cannot make canonical path: No such file or directory [tests/models/does_not_exist.glb]
+PASS: Low/High depth targets, masked and mirrored silhouettes, blend omission
+PASS: model textures/UV/sRGB, CPU/GPU/image reuse, reflection winding, alpha mask/blend sorting, malformed texture/missing file fallback and GL state

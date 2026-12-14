@@ -1,0 +1,20 @@
+{
+  "source": "https://opengameart.org/content/npc-girl-stef",
+  "download": "https://opengameart.org/sites/default/files/stef_npc1_1.zip",
+  "author": "supersteve",
+  "license": "CC0-1.0",
+  "source_zip_sha256": "3b1f65c188ffd91dd237dae3d670d8b1d390ce7e96a251dd13ec5b8fb5d6fe22",
+  "changes": "Legacy Blender materials converted to Principled and rebound to supplied maps. Rig, UVs and authored animation clips exported to glTF. Runtime caches walk poses; child variants use age-adjusted proportions.",
+  "files": {
+    "female.bin": "1f91d755746c0aeed8346d0a5a80a403085378920fb00d616ffa3b87d31c6ede",
+    "female.gltf": "42fcd7d5035087392aeb68edd3d7f352cbc867a117013a7456e86737109174b9",
+    "texture-0.jpg": "b43ce788d3c4e9c6778cfa31091a89bc4ac0216589cd2c6c53290e4ada19d85a",
+    "texture-1.jpg": "a781fbc2e9c39551877940e0e35b46d79b67bc2e643befe86c25ece7f7e7337b",
+    "texture-2.jpg": "36eaf44787e5b175d9ca2bb1077e589392413eade5747ccc0972a158ec1db5d7",
+    "texture-3.jpg": "8530ecb3101daf553977d934784ff7afc2b260a19c99e7bce8593006ae665d75",
+    "texture-4.jpg": "09fb2de72f683739dd34a028c65c97a1bf60455cb56528bc43b8866110fbf45a",
+    "texture-5.jpg": "8dfa4fa9ca4ae69e69099d8ef5c13b2ddcf8cb44cee128d6e5b09df9cea62d81",
+    "texture-6.jpg": "0707e987744ce4f0e3281954f5450e6bdab70db9fa534bbab54ea66d72e48817",
+    "texture-7.jpg": "42d44af7612b58bb9ffd6ba98efa61b446770b18696004fcab9936e21b0e6ddb"
+  }
+}

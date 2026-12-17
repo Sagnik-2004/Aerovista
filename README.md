@@ -70,7 +70,7 @@ Clone this repository, or download its source ZIP and extract it. For a clone,
 replace the example URL with this repository's actual URL:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/AeroVista.git
+git clone https://github.com/Sagnik-2004/AeroVista.git
 cd AeroVista
 ```
 
